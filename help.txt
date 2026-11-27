@@ -1,0 +1,20 @@
+==============================================================
+  APPLICATION DE GESTION DES RÉSERVATIONS DE SALLES
+  Programmation Java avancée — Devoir surveillé
+  Auteur : FAX Charifa — 4ème année Cycle Ingénieur IDIA, ENSA Safi
+==============================================================
+
+Base de données
+- Importer sql/ReservationDB.sql dans une base nommée ReservationDB
+- Exécuter sql/utilisateur_mysql.sql
+  utilisateur MySQL : reservation / reservation123
+- Port MySQL utilisé : 3307 (à changer dans src/db/DatabaseConnection.java si besoin)
+
+Lancement
+- java -jar ReservationServer.jar
+- java -jar ReservationClient.jar
+
+Comptes
+- admin@ensa.ma / admin123 (ADMIN)
+- ahmed@ensa.ma / user123
+- sara@ensa.ma / user123

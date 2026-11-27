@@ -1,0 +1,6 @@
+bin/
+logs.txt
+*.dat
+*.csv
+.vscode/
+dist/src/
